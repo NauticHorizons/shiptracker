@@ -378,6 +378,33 @@
         "sog": 0.4,
         "navigational_status": 0
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.12749,
+          16.88021
+        ]
+      },
+      "properties": {
+        "mmsi": 244528000,
+        "date": "03.12.2026",
+        "timestamp_utc": "2026-12-03T13:19:13+00:00",
+        "cog": 253.0,
+        "sog": 6.0,
+        "navigational_status": 0,
+        "wetterzustand": "Bedeckt",
+        "luftdruck": 1018.4,
+        "windrichtung": 87.0,
+        "windstaerke": 9.9,
+        "bewoelkung": 98.0,
+        "lufttemperatur": 29.8,
+        "wassertemperatur": 26.9,
+        "niederschlag": 0.0,
+        "wellenhoehe": 1.12
+      }
     }
   ]
 }
