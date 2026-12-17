@@ -458,26 +458,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -61.39124,
-          15.30448
+          -61.3922,
+          15.30444
         ]
       },
       "properties": {
         "mmsi": 244528000,
         "date": "17.12.2026",
-        "timestamp_utc": "2026-12-17T20:34:38+00:00",
+        "timestamp_utc": "2026-12-17T23:56:18+00:00",
         "cog": 360.0,
         "sog": 0.1,
-        "navigational_status": 1,
+        "navigational_status": 8,
         "wetterzustand": "Sonnig",
-        "luftdruck": 1012.4,
-        "windrichtung": 69.0,
-        "windstaerke": 13.3,
+        "luftdruck": 1013.1,
+        "windrichtung": 61.0,
+        "windstaerke": 9.4,
         "bewoelkung": 2.0,
-        "lufttemperatur": 26.4,
-        "wassertemperatur": 28.6,
+        "lufttemperatur": 23.7,
+        "wassertemperatur": 28.5,
         "niederschlag": 0.0,
-        "wellenhoehe": 1.14
+        "wellenhoehe": 1.12
       }
     }
   ]
