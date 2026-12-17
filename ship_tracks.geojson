@@ -249,14 +249,18 @@
           [
             -61.35357,
             15.17149
+          ],
+          [
+            -61.39124,
+            15.30448
           ]
         ]
       },
       "properties": {
         "mmsi": 244528000,
         "start_time": "2026-10-17T16:26:40+00:00",
-        "end_time": "2026-12-17T16:05:09+00:00",
-        "total_points": 61,
+        "end_time": "2026-12-17T20:34:38+00:00",
+        "total_points": 62,
         "track_type": "AIS_position_reports"
       }
     }
