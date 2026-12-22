@@ -479,6 +479,33 @@
         "niederschlag": 0.0,
         "wellenhoehe": 1.12
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.41791,
+          14.78953
+        ]
+      },
+      "properties": {
+        "mmsi": 244528000,
+        "date": "22.12.2026",
+        "timestamp_utc": "2026-12-22T00:32:49+00:00",
+        "cog": 177.0,
+        "sog": 5.0,
+        "navigational_status": 0,
+        "wetterzustand": "Sonnig",
+        "luftdruck": 1016.2,
+        "windrichtung": 89.0,
+        "windstaerke": 18.4,
+        "bewoelkung": 3.0,
+        "lufttemperatur": 27.7,
+        "wassertemperatur": 28.4,
+        "niederschlag": 0.0,
+        "wellenhoehe": 1.28
+      }
     }
   ]
 }
