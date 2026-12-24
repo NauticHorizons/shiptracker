@@ -1,28 +1,28 @@
 {
   "WeatherData": {
-    "wetterzustand": "Sonnig",
-    "luftdruck": 1011.9,
-    "windrichtung": 69,
-    "windstaerke": 25.1,
-    "bewoelkung": 4,
-    "lufttemperatur": 27.7,
+    "wetterzustand": "\u00dcberwiegend klar",
+    "luftdruck": 1013.6,
+    "windrichtung": 76,
+    "windstaerke": 25.4,
+    "bewoelkung": 32,
+    "lufttemperatur": 27.8,
     "niederschlag": 0.0,
     "wassertemperatur": 28.3,
-    "wellenhoehe": 1.26
+    "wellenhoehe": 1.14
   },
-  "timestamp_utc": "2026-12-23T21:23:18+00:00",
+  "timestamp_utc": "2026-12-24T01:56:19+00:00",
   "PositionReport": {
-    "Cog": 360,
+    "Cog": 356,
     "CommunicationState": 999,
-    "Latitude": 13.00592,
-    "Longitude": -61.24527,
+    "Latitude": 13.00587,
+    "Longitude": -61.24528,
     "MessageID": 999,
     "NavigationalStatus": 0,
     "PositionAccuracy": true,
     "Raim": true,
     "RateOfTurn": 999,
     "RepeatIndicator": 999,
-    "Sog": 0.2,
+    "Sog": 0.3,
     "Spare": 999,
     "SpecialManoeuvreIndicator": 999,
     "Timestamp": 999,
@@ -34,8 +34,8 @@
     "MMSI": "244528000",
     "MMSI_String": "244528000",
     "ShipName": "REGINA MARIS",
-    "latitude": 13.00592,
-    "longitude": -61.24527,
-    "time_utc": "2026-12-23T21:23:18+00:00"
+    "latitude": 13.00587,
+    "longitude": -61.24528,
+    "time_utc": "2026-12-24T01:56:19+00:00"
   }
 }
