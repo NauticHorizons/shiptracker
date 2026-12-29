@@ -539,26 +539,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -70.68975,
-          13.04459
+          -71.11532,
+          12.83502
         ]
       },
       "properties": {
         "mmsi": 244528000,
         "date": "29.12.2026",
-        "timestamp_utc": "2026-12-29T18:00:37+00:00",
-        "cog": 243.0,
-        "sog": 6.9,
+        "timestamp_utc": "2026-12-29T22:07:09+00:00",
+        "cog": 248.0,
+        "sog": 7.0,
         "navigational_status": 0,
-        "wetterzustand": "Sonnig",
-        "luftdruck": 1010.2,
-        "windrichtung": 99.0,
-        "windstaerke": 32.5,
-        "bewoelkung": 7.0,
-        "lufttemperatur": 27.4,
-        "wassertemperatur": 26.6,
-        "niederschlag": 0.0,
-        "wellenhoehe": 1.78
+        "wassertemperatur": 26.4,
+        "wellenhoehe": 1.92
       }
     }
   ]
