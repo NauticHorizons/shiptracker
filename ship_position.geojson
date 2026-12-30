@@ -553,6 +553,33 @@
         "wassertemperatur": 26.4,
         "wellenhoehe": 1.92
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.37511,
+          12.34955
+        ]
+      },
+      "properties": {
+        "mmsi": 244528000,
+        "date": "30.12.2026",
+        "timestamp_utc": "2026-12-30T09:58:22+00:00",
+        "cog": 238.0,
+        "sog": 6.1,
+        "navigational_status": 0,
+        "wetterzustand": "Bedeckt",
+        "luftdruck": 1009.8,
+        "windrichtung": 89.0,
+        "windstaerke": 31.3,
+        "bewoelkung": 95.0,
+        "lufttemperatur": 26.1,
+        "wassertemperatur": 26.0,
+        "niederschlag": 0.0,
+        "wellenhoehe": 1.7
+      }
     }
   ]
 }
